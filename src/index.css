@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 25% 97%;
+    --foreground: 20 20% 15%;
+
+    --card: 30 30% 99%;
+    --card-foreground: 20 20% 15%;
+
+    --popover: 30 30% 99%;
+    --popover-foreground: 20 20% 15%;
+
+    --primary: 0 72% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 30 20% 92%;
+    --secondary-foreground: 20 20% 25%;
+
+    --muted: 30 15% 93%;
+    --muted-foreground: 20 10% 45%;
+
+    --accent: 25 80% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 25 15% 88%;
+    --input: 25 15% 88%;
+    --ring: 0 72% 50%;
+
+    --radius: 0.75rem;
+
+    --surface: 30 20% 95%;
+    --surface-alt: 30 15% 93%;
+
+    --sidebar-background: 30 30% 99%;
+    --sidebar-foreground: 20 20% 15%;
+    --sidebar-primary: 0 72% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 30 15% 93%;
+    --sidebar-accent-foreground: 20 20% 25%;
+    --sidebar-border: 25 15% 88%;
+    --sidebar-ring: 0 72% 50%;
+
+    --success: 145 60% 40%;
+    --success-foreground: 0 0% 100%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Nunito', sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .warm-shadow {
+    box-shadow: 0 2px 12px hsl(25 30% 50% / 0.08), 0 1px 3px hsl(25 30% 50% / 0.06);
+  }
+
+  .warm-shadow-lg {
+    box-shadow: 0 8px 30px hsl(25 30% 50% / 0.1), 0 2px 8px hsl(25 30% 50% / 0.06);
+  }
+
+  .warm-gradient {
+    background: linear-gradient(135deg, hsl(30 30% 97%) 0%, hsl(20 20% 95%) 50%, hsl(30 25% 96%) 100%);
+  }
+
+  .card-hover {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .card-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px hsl(25 30% 50% / 0.12), 0 2px 8px hsl(25 30% 50% / 0.08);
+  }
+}
